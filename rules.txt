@@ -117,6 +117,7 @@
 /2021-03-10-how-philadelphia-supported-local-businesses-during-an-unprecedented-year/	301  /2021-03-10-how-philadelphia-supported-local-businesses-during-an-unprecedented-year/
 /2021-03-12-the-heat-is-on-lifeguard-training-resumes-at-parks-rec/	301  /2021-03-12-lifeguard-training-resumes-at-parks-rec/
 /2021-04-21-philadelphia-more-beautiful-committee-pmbc-2021-clean-block-schedule/ 301  /2022-03-23-2022-philadelphia-more-beautiful-committee-clean-block-events/
+/2021-04-28-child-tax-credit-what-you-need-to-know/  301  /services/payments-assistance-taxes/taxes/tax-credits/resident-tax-credits/child-tax-credit-ctc-resources/
 /2021-05-05-mayor-kenneys-public-schedule-for-wednesday-may-5-2021/	301  /2021-05-04-mayor-kenneys-public-schedule-for-wednesday-may-5-2021/
 /2021-05-14-may-is-building-safety-month/	301  /departments/department-of-licenses-and-inspections/
 /2021-05-26-18-new-places-to-play-at-parks-rec-sites/	301  /2021-05-22-18-new-places-to-play-at-parks-rec-sites/
@@ -212,6 +213,11 @@
 /aging(.*)                                301  /departments/mayors-commission-on-aging/
 /Air-?Quality-?Purple-?PM                 301  /2026-07-17-philadelphia-under-code-purple-air-quality-alert-for-particulate-matter-2/
 /air-?quality-?red-?pm                    301  /2026-07-16-philadelphia-under-code-red-air-quality-alert-for-particulate-matter/
+/announcements/apply-for-child-tax-credit/  301  /services/payments-assistance-taxes/taxes/tax-credits/resident-tax-credits/child-tax-credit-ctc-resources/
+/announcements/minimum-wage-standard-update/  301  /documents/minimum-wage-standard-for-the-city-of-philadelphia/
+/announcements/new-grant-program-for-select-philadelphia-hair-care-businesses/  301  /the-latest/
+/announcements/new-report-on-the-impact-of-fines-and-fees-in-philadelphia/  301  /documents/the-impact-of-criminal-court-and-prison-fines-and-fees-in-philadelphia/
+/announcements/snap-benefits-have-changed-find-the-latest-updates/  301  /2025-09-05-what-you-need-to-know-about-significant-changes-to-snap-benefits/
 /america                                  301  https://phl.maps.arcgis.com/apps/MapJournal/index.html?appid=b0d5efe6fb7a4ed7a5fd9c3c681b8b41
 /aqi-redirect                             301  /services/mental-physical-health/environmental-health-hazards/air-quality/
 /aqi(.*)                                  301  /services/mental-physical-health/environmental-health-hazards/air-quality/
@@ -463,6 +469,7 @@
 /departments/education                    301  /departments/office-of-children-and-families/
 /departments/emergency-management         301  /departments/oem
 /departments/emergency-management/(.*)    301  /departments/oem/$1
+/departments/fair-housing-commission/tenant-protections/covid-19-emergency-tenant-protections/  301  /departments/fair-housing-commission/
 /departments/gas/                         301  /departments/philadelphia-gas-commission/ 
 /departments/health-and-human-services/data-management-office 301  /departments/office-of-integrated-data-for-evidence-and-action/
 /departments/historical/	                301  /departments/philadelphia-historical-commission/
@@ -791,6 +798,7 @@
 /documents/civil-forfeiture-settlement-notice/	301  /2018-09-18-city-announces-settlement-in-civil-forfeiture-class-action-suit/
 /documents/cleanup-calendar/               301  /programs/vacant-lot-program/
 /documents/cobbs-creek-trail-island-woodland-glenmore/  301  /programs/transportation-projects/cobbs-creek-trail-extension-island-avenue-woodland-to-glenmore/ 
+/documents/columbus-statue-public-input-process/  301  /documents/
 /documents/community-based-organization-cbo-rapid-test-kit-distribution-program/ 301  /documents/covid-19-test-kit-distribution-program/
 /documents/community-school-profiles-fall-2016-cohort/ 301  /programs/community-schools/
 /documents/construction-impacting-adjacent-property-documents/	301  /departments/department-of-licenses-and-inspections/resources/construction-that-impacts-an-adjacent-property/#/
@@ -807,6 +815,7 @@
 /documents/covid-19-resource-translations  301  /programs/coronavirus-disease-2019-covid-19/guidance/guidance-documents/
 /documents/covid-19-vaccine-distribution-plan-overview/	301  /programs/coronavirus-disease-2019-covid-19/faq/#vaccines
 /documents/data-and-statistics-report/  301   /departments/mayors-commission-on-aging/
+/documents/declaration-of-emergency-related-to-hurricane-ida/  301  /documents/
 /documents/deed-and-mortgage-fraud-resources/   301  /documents/deed-and-mortgage-fraud-report-form/ 
 /documents/deed-and-mortgage-fraud-report-form/ 301  /services/property-lots-housing/get-help-with-deed-or-mortgage-fraud/report-suspected-deed-or-mortgage-fraud/ 
 /documents/deferred-retirement-option-plan-drop-application/	301  /documents/pension-deferred-retirement-option-plan-drop-application/
@@ -831,6 +840,7 @@
 /documents/eclipse-public-information-webinar-slides/	301  /departments/department-of-licenses-and-inspections/permits-and-certificates/help-using-eclipse/#/
 /documents/electronic-funds-transfer-ach-enrollment-for-vendors-and-foster-parents/ 301  /services/payments-assistance-taxes/payments-from-the-city/enroll-in-direct-deposit-as-a-vendor-or-a-foster-parent/
 /documents/emergency-contact-form/        301  /documents/family-emergency-plan/
+/documents/emergency-housing-protection-act-materials-for-tenants-and-landlords/  301  /departments/fair-housing-commission/
 /documents/emergency-preparedness-brochures/ 301  https://hip.phila.gov/emergency-response/php-community-resources/
 /documents/employer-requested-2020-wage-tax-refund-template/ 301  /services/payments-assistance-taxes/taxes/refunds/request-a-wage-tax-refund/
 /documents/employer-requested-2021-wage-tax-refund-template/ 301  /departments/department-of-revenue/forms-documents/tax-forms-and-instructions/#/
@@ -980,6 +990,7 @@
 /documents/request-for-proposals-a-new-shared-housing-pilot-program/	301  /departments/office-of-the-chief-administrative-officer/contract-opportunities-with-special-application-processes/
 /documents/request-for-proposals-to-operate-a-shallow-rent-program-home200/	301  /departments/office-of-the-chief-administrative-officer/contract-opportunities-with-special-application-processes/
 /documents/request-for-proposals-to-operate-a-single-room-occupancy-program/	301  /departments/office-of-the-chief-administrative-officer/contract-opportunities-with-special-application-processes/
+/documents/restaurant-fire-safety-checklist/  301  /services/safety-emergency-preparedness/fire-safety/
 /documents/resources-for-child-care-and-summer-camp-operators-during-covid-19/	301  /programs/coronavirus-disease-2019-covid-19/
 /documents/resources-for-families-of-children-with-special-health-care-needs/  301  /departments/department-of-public-health/health-centers/family-health/
 /documents/response-to-horsey-buckner-hefflers-reconciliation-recommendations/    301  /documents/reconciliation-task-force-archives/
@@ -1887,6 +1898,9 @@
 /programs/programs-for-people-with-disabilities/volunteer/	301  /programs/programs-for-people-with-disabilities/
 /programs/rebuild/careers/                301  /programs/rebuild/training-programs/
 /programs/rebuild/explore-the-rebuild-sites/ 301  /programs/rebuild/project-sites/
+/programs/rebuild/our-team/nonprofit-partners/  301  /programs/rebuild/
+/programs/rebuild/our-team/eop-oversight-committee/  301  /programs/rebuild/
+/programs/rebuild/our-team/rebuild-oversight-board/  301  /programs/rebuild/
 /programs/rebuild/programs                301  /programs/rebuild/for-businesses/
 /programs/rebuild/project-sites/fotteral-square/ 301  /programs/rebuild/project-sites/fotterall-square/
 /programs/rebuild/project-sites/panati-recreation-center/  301  /programs/rebuild/project-sites/panati-playground/
