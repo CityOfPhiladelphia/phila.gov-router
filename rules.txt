@@ -1359,6 +1359,9 @@
 /media/20221018201649/Philadelphia-Streetery-License-Restaurant-Owners-Guide-Version-1.0.pdf  301  /documents/dine-outdoors-philadelphia-license-guides/
 /media/20221026121750/Pensions-beneficiary-designation-form-20221019.pdf  301  /departments/board-of-pensions-and-retirement/
 /media/20221208093546/IE-Calendar-12.221.pdf  301  /programs/coronavirus-disease-2019-covid-19/faq/
+/media/20250501105947/trb-petition-form-2025-05.pdf  301  /media/20261201133838/oar-tax-review-petition-form-112426.pdf
+/media/20250501110013/trb-water-petition-form-2025-05.pdf  301  /media/20261201133838/oar-tax-review-petition-form-112426.pdf
+/media/20250502104106/oar-appeal-reserved-residential-parking-disability-2025-05.pdf  301  /media/20261201133839/oar-disability-reserved-parking-petition-form-112426.pdf
 /mobile-?services-?providers              301  /services/permits-violations-licenses/apply-for-a-permit/permits-for-mobile-service-providers/
 /mpox                                     301  /programs/monkeypox
 /mocs                                     301  /departments/office-of-community-empowerment-and-opportunity/
@@ -2292,7 +2295,7 @@
 /services/mental-physical-health/air-quality/                  301  /services/mental-physical-health/environmental-health-hazards/air-quality/
 /services/mental-physical-health/code-blue/                    301  /services/safety-emergency-preparedness/extreme-weather/code-blue/
 /services/mental-physical-health/cooling-centers/	             301  /services/safety-emergency-preparedness/extreme-weather/find-a-cooling-center/
-/services/mental-physical-health/environmental-health-hazards/air-quality/  301  https://experience.arcgis.com/experience/35a3b9706b2946ba937a33de049ffae5/page/Resource-Center
+/services/mental-physical-health/environmental-health-hazards/air-quality/  301  https://experience.arcgis.com/experience/35a3b9706b2946ba937a33de049ffae5/page/Air-Quality-Near-Me
 /services/mental-physical-health/environmental-health-hazards/code-blue/    301  /services/safety-emergency-preparedness/extreme-weather/code-blue/
 /services/mental-physical-health/environmental-health-hazards/cooling-centers/	301  /services/safety-emergency-preparedness/extreme-weather/find-a-cooling-center/
 /services/mental-physical-health/environmental-health-hazards/covid-19  301  /programs/coronavirus-disease-2019-covid-19/
