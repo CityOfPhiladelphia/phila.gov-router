@@ -953,6 +953,7 @@
 /documents/philadelphia-resilience-project-recovering-together/ 301  /documents/philadelphia-resilience-project-archives/
 /documents/philadelphia-solar-rebate-one-pager/  301  https://solarizegreaterphl.org/
 /documents/philadelphia-solar-rebate-regulations/   301  https://solarizegreaterphl.org/
+/documents/philadelphia-streetery-license-guide-outdoor-dining-program/   301  /documents/dine-outdoors-philadelphia-license-guides/
 /documents/philadelphia-tax-center-educational-materials/	301  /guides/philadelphia-tax-center/
 /documents/philadelphias-consolidated-and-action-plans/	301  /documents/five-year-consolidated-plan-annual-action-plans-and-reports/
 /documents/philly-counts-booster-guidance-information/	301  /services/mental-physical-health/get-vaccinated/get-your-covid-19-vaccine/
@@ -1947,6 +1948,7 @@
 /ps360/1000-?day                          301  https://storymaps.arcgis.com/stories/87bbf88fde8c45fd886a4b9c6cf7f992
 /ps360/kensington                         301  https://experience.arcgis.com/experience/0e59ffc62b32428d8014b80e17ae3475 
 /ps360/BuildPHL                           301  https://experience.arcgis.com/experience/8ba8f346d8e04a72bd1ef4f4467f6a6d
+/ps360/nuisancebiz                        301  https://experience.arcgis.com/experience/1f02a97f8dcf4c7abaf9e26e4752d58c
 /ps360/riverview                          301  https://storymaps.arcgis.com/stories/0f91b5c77acf4683b8d9d39d2c604139 
 /ps360/overdose-?canvassing                301  https://storymaps.arcgis.com/stories/7b63e9c0d16143f494adda18de3c9afd
 /ps-?360                                  301  https://philly-stat-360.phila.gov/
