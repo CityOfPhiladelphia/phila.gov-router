@@ -1946,11 +1946,13 @@
 /property/data$                           301  /property/data/
 /property/data/(.*)                       200  https://cityofphiladelphia.github.io/property-download/$1
 /ps360/1000-?day                          301  https://storymaps.arcgis.com/stories/87bbf88fde8c45fd886a4b9c6cf7f992
+/ps360/ccme-2026                          301  https://storymaps.arcgis.com/stories/ee3a6fe502204c06873be28ff3616081
 /ps360/kensington                         301  https://experience.arcgis.com/experience/0e59ffc62b32428d8014b80e17ae3475 
 /ps360/BuildPHL                           301  https://experience.arcgis.com/experience/8ba8f346d8e04a72bd1ef4f4467f6a6d
 /ps360/nuisancebiz                        301  https://experience.arcgis.com/experience/1f02a97f8dcf4c7abaf9e26e4752d58c
 /ps360/riverview                          301  https://storymaps.arcgis.com/stories/0f91b5c77acf4683b8d9d39d2c604139 
-/ps360/overdose-?canvassing                301  https://storymaps.arcgis.com/stories/7b63e9c0d16143f494adda18de3c9afd
+/ps360/sotc-2026                          301  https://storymaps.arcgis.com/stories/45fc8465b0a04063b654e0fd0303b5d4
+/ps360/overdose-?canvassing               301  https://storymaps.arcgis.com/stories/7b63e9c0d16143f494adda18de3c9afd
 /ps-?360                                  301  https://philly-stat-360.phila.gov/
 /PSARC                                    301  /2026-07-15-philadelphia-sexual-assault-response-center  
 /pt$                                      301  /pt/
