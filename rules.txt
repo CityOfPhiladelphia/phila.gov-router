@@ -786,6 +786,7 @@
 /documents/buprenorphine-detailing-action-kit/	301  /documents/buprenorphine-detailing-action-kit-for-physicians/
 /documents/business-financial-support-applications/   301  /departments/department-of-commerce/for-businesses/financial-support/
 /documents/business-income-receipts-tax-birt-no-tax-liability-form/ 301  /departments/department-of-revenue/forms-documents/tax-forms-and-instructions/#/
+/documents/business-service-managers-map/   301  /services/business-self-employment/support-for-businesses/meet-your-areas-business-service-manager/ 
 /documents/cao-by-the-numbers/             301  /documents/cao-reports/
 /documents/certification-agencies-for-minority-women-disabled-owned-businesses/  301  /departments/office-of-business-impact-and-economic-advancement/divisions/office-of-economic-opportunity/ 
 /documents/change-of-address-authorization-form-for-pensioners/	301  /departments/board-of-pensions-and-retirement/resources/#applications-and-forms
@@ -956,6 +957,7 @@
 /documents/philadelphia-streetery-license-guide-outdoor-dining-program/   301  /documents/dine-outdoors-philadelphia-license-guides/
 /documents/philadelphia-tax-center-educational-materials/	301  /guides/philadelphia-tax-center/
 /documents/philadelphias-consolidated-and-action-plans/	301  /documents/five-year-consolidated-plan-annual-action-plans-and-reports/
+/departments/philly311/philly311-monthly-reports/  301  https://www.phila.gov/departments/philly311/community-engagement?utm_source=philly311_monthly_reports&utm_medium=redirect&utm_campaign=philly311_monthly_reports_retirement
 /documents/philly-counts-booster-guidance-information/	301  /services/mental-physical-health/get-vaccinated/get-your-covid-19-vaccine/
 /documents/phl-city-id-flyer/	301  /programs/phl-city-id/
 /documents/phlcontracts-information/      301  /documents/phlcontracts-user-guides/
@@ -1030,6 +1032,7 @@
 /documents/w-2-1099-notice-requirements-for-businesses/	301  /documents/earned-income-tax-credit-eitc-employer-notice/
 /documents/water-revenue-bureau-petition-for-appeal/  301  /departments/tax-review-board/tax-review-board-forms-and-instructions/
 /documents/water-sewer-system-diagrams/	301  https://water.phila.gov/customer-responsibilities/
+/documents/winter-?weather-?guide/        301  /guides/winter-weather-guide/
 /documents/workforce-professional-alliance-resource-guide/	301  /documents/business-attraction-materials/#workforce-professional-alliance-2023-resource-guide
 /documents/youth-residential-placement-task-force-annual-reports/ 301  /departments/health-and-human-services/youth-residential-placement-task-force/
 /documents/zika-prevention-resources/	301  /departments/department-of-public-health/
@@ -1347,6 +1350,7 @@
 /media/20190529113010/AHS-NPP.pdf	301  /documents/notice-of-privacy-practices/
 /media/20190523104321/SIP-application-5-23-19.pdf  301  /programs/storefront-improvement-program/
 /media/20190903095045/Fraud-Report-9-3-19.pdf  301  /services/property-lots-housing/get-help-with-deed-or-mortgage-fraud/report-suspected-deed-or-mortgage-fraud/
+/media/20200223185811/Unpresented-Bond-Procedures-2020.pdf  301  /media/20261216171410/unpresented-bond-procedures-121626.pdf
 /media/20200423151504/EO-1-11-Nepotism.pdf	301  /departments/mayor/executive-orders/#/?table=%2520Mayoral%2520executive%2520orders%2520from%25201952%2520to%2520the%2520present&q=1-11:%20Prohibition%20Against%20Nepotism%20(2011)
 /media/20200423151508/EO-10-16-Acceptance-of-gifts.pdf	301  /departments/mayor/executive-orders/#/?table=%2520Mayoral%2520executive%2520orders%2520from%25201952%2520to%2520the%2520present&q=10-16:%20Acceptance%20of%20Gifts%20by%20City%20Officers%20and%20Employees
 /media/20200423151508/EO-12-16-Outside-self-employment.pdf	301  /departments/mayor/executive-orders/#/?table=%2520Mayoral%2520executive%2520orders%2520from%25201952%2520to%2520the%2520present&q=12-16:%20Regulation%20of%20Outside%20Employment%20and%20Self-Employment%20of%20City%20Officers%20and%20Employees
@@ -1363,6 +1367,7 @@
 /media/20250501105947/trb-petition-form-2025-05.pdf  301  /media/20261201133838/oar-tax-review-petition-form-112426.pdf
 /media/20250501110013/trb-water-petition-form-2025-05.pdf  301  /media/20261201133838/oar-tax-review-petition-form-112426.pdf
 /media/20250502104106/oar-appeal-reserved-residential-parking-disability-2025-05.pdf  301  /media/20261201133839/oar-disability-reserved-parking-petition-form-112426.pdf
+/media/20260106154900/Business-Action-Team-Map-2026.pdf   301  /services/business-self-employment/support-for-businesses/meet-your-areas-business-service-manager/ 
 /medicaid                                 301  /2026-09-29-changes-coming-to-medicaid-what-you-need-to-know/                   
 /mobile-?services-?providers              301  /services/permits-violations-licenses/apply-for-a-permit/permits-for-mobile-service-providers/
 /mpox                                     301  /programs/monkeypox
